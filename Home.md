@@ -13,4 +13,5 @@ Here you'll find all of the new features of **BetterDres** and how to use them!
 ### Other Changes
 * [Dres](https://github.com/jnats/BetterDres/wiki/Dres)
 
+### Screenshots
 ![](https://i.imgur.com/NQbdPS7.png)
