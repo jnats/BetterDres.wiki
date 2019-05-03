@@ -2,7 +2,7 @@
 Panca is a small, shy moon. It's been said that whenever someone gets too close to its comfort zone, it starts panicking and tries to throw you out.
 
 ### Orbital Characteristics
-SemiMajorAxis: 16,000,000m
+Semi-Major Axis: 16,000,000m
 
 Inclination: -1.34°
 
