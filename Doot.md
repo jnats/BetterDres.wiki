@@ -2,7 +2,7 @@
 Doot is the polar opposite of Puff, while Puff is made of incredibly light, and oddly-coloured material, Doot seems to have a makeup of mostly heavy metals and rock, giving it an incredibly large gravity well for its size.
 
 ### Orbital Characteristics
-SemiMajorAxis: 1,138,000m
+Semi-Major Axis: 1,138,000m
 
 Inclination: 8.982°
 
