@@ -3,9 +3,12 @@ Og is the solitary guardian of the Dresian system. Overlooking all the smaller m
 
 ### Orbital Characteristics
 Og orbits around Dres at a:
-*Semi-Major Axis*: 21,000,000m.
-*Inclination*: 3.52°
-*Eccentricity*: 0.04.
+Semi-Major Axis: 21,000,000m.
+
+Inclination: 3.52°
+
+Eccentricity: 0.04.
+
 
 ### Interesting Properties
 It is tidally locked around Dres, and because of this fact, it can take Og almost 190d to make a full rotation!
